@@ -1,0 +1,6 @@
+{
+  "name": "Markowitz Lab — Mean-Variance Portfolio Optimization",
+  "description": "Interactive mathematical analysis, Lagrange multiplier derivations, numerical simulation, and efficient frontier comparison for constrained and unconstrained mean-variance portfolios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
